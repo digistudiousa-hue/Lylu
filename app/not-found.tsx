@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
 
-export const metadata = { title: "Not found — Lylu" };
+export const metadata = { title: "Not found | Lylu" };
 
 export default function NotFound() {
   return (
@@ -32,7 +32,7 @@ export default function NotFound() {
         </h1>
         <p className="mt-4 max-w-md text-muted">
           The link is broken, the page moved, or it was never here to begin with.
-          Either way — let&apos;s get you back.
+          Either way, let&apos;s get you back.
         </p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <Link

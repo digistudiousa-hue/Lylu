@@ -1,7 +1,7 @@
 import PageShell from "@/components/PageShell";
 import { SIGNUP_URL } from "@/lib/site";
 
-export const metadata = { title: "About — Lylu" };
+export const metadata = { title: "About | Lylu" };
 
 export default function AboutPage() {
   return (
@@ -11,12 +11,13 @@ export default function AboutPage() {
           About
         </div>
         <h1 className="text-5xl font-bold tracking-tight text-white">
-          Outbound, without the stack tax.
+          Fewer tools. More customers.
         </h1>
         <p className="mt-6 text-lg text-muted">
-          Lylu exists because the lead-gen stack got bloated and expensive.
-          We&apos;re rebuilding it the way it should have been from day one —
-          one tool, fair pricing, no procurement calls.
+          Lylu started because finding new customers had become expensive and
+          complicated: a scraper here, a spreadsheet there, another tool to
+          follow up. We&apos;re rebuilding it into one simple place, with fair
+          pricing and no sales calls.
         </p>
       </section>
 
@@ -25,25 +26,25 @@ export default function AboutPage() {
           <div className="rounded-xl border border-border bg-panel/60 p-6">
             <div className="text-white font-semibold">What we believe</div>
             <p className="mt-2 text-sm text-muted">
-              Outbound is a craft. The tools shouldn&apos;t fight you. Data
-              should be clean, fast, and cheap enough to experiment with.
-              Pricing should be obvious. A 5-minute trial should be possible.
+              Finding customers should be simple. Your tools shouldn&apos;t fight
+              you, your data should be clean and affordable, and pricing should
+              be obvious. You should be able to try it in five minutes.
             </p>
           </div>
           <div className="rounded-xl border border-border bg-panel/60 p-6">
             <div className="text-white font-semibold">Who we build for</div>
             <p className="mt-2 text-sm text-muted">
-              Lead-gen agencies, local SEO shops, fractional SDRs, and
-              operators who pitch SMBs every day. People who need
-              answers in seconds, not seat licenses.
+              Anyone who needs more customers, from accountants and consultants
+              to agencies and local service businesses. People who want answers
+              in minutes, not seat licenses and sales calls.
             </p>
           </div>
           <div className="rounded-xl border border-border bg-panel/60 p-6">
-            <div className="text-white font-semibold">What we&apos;re shipping</div>
+            <div className="text-white font-semibold">What we&apos;re building</div>
             <p className="mt-2 text-sm text-muted">
-              Business Hub today. Decision Makers, AI sequences, and
-              done-for-you sending on a public roadmap. We ship in weeks,
-              not quarters.
+              Finding leads today. The right contact, guided follow-up, and
+              done-for-you outreach are on the way. We ship in weeks, not
+              quarters.
             </p>
           </div>
           <div className="rounded-xl border border-border bg-panel/60 p-6">

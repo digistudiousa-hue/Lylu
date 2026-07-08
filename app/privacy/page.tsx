@@ -1,6 +1,6 @@
 import LegalLayout from "@/components/LegalLayout";
 
-export const metadata = { title: "Privacy Policy — Lylu" };
+export const metadata = { title: "Privacy Policy | Lylu" };
 
 const H2 = ({ children }: { children: React.ReactNode }) => (
   <h2 className="mt-10 mb-3 text-xl font-semibold text-white">{children}</h2>
@@ -30,27 +30,27 @@ export default function PrivacyPage() {
       <P>We collect the following categories of information:</P>
       <UL>
         <li>
-          <strong className="text-white">Account information</strong> — name,
+          <strong className="text-white">Account information</strong>:name,
           email address, and password, provided through our authentication
           partner Clerk.
         </li>
         <li>
-          <strong className="text-white">Payment information</strong> — billing
+          <strong className="text-white">Payment information</strong>:billing
           details processed directly by Stripe. We do not store full card
           numbers on our servers.
         </li>
         <li>
-          <strong className="text-white">Usage data</strong> — searches
+          <strong className="text-white">Usage data</strong>:searches
           performed, filters applied, leads viewed and exported, and timestamps,
           stored to operate the Service and bill credits accurately.
         </li>
         <li>
-          <strong className="text-white">Device and log data</strong> — IP
+          <strong className="text-white">Device and log data</strong>:IP
           address, browser type, device identifiers, and access logs collected
           automatically.
         </li>
         <li>
-          <strong className="text-white">Cookies</strong> — used for
+          <strong className="text-white">Cookies</strong>:used for
           authentication sessions and basic analytics. You can disable cookies
           in your browser, but the Service may not function correctly.
         </li>
@@ -85,19 +85,19 @@ export default function PrivacyPage() {
       <P>We share data only with the service providers needed to operate the Service:</P>
       <UL>
         <li>
-          <strong className="text-white">Stripe</strong> — payment processing
+          <strong className="text-white">Stripe</strong>:payment processing
           and fraud prevention.
         </li>
         <li>
-          <strong className="text-white">Clerk</strong> — authentication and
+          <strong className="text-white">Clerk</strong>:authentication and
           identity management.
         </li>
         <li>
-          <strong className="text-white">Supabase</strong> — application
+          <strong className="text-white">Supabase</strong>:application
           database hosting.
         </li>
         <li>
-          <strong className="text-white">Vercel</strong> — application hosting
+          <strong className="text-white">Vercel</strong>:application hosting
           and CDN.
         </li>
       </UL>

@@ -3,15 +3,15 @@ import PricingGrid from "@/components/PricingGrid";
 import Comparison from "@/components/Comparison";
 
 export const metadata = {
-  title: "Pricing — Lylu",
+  title: "Pricing | Lylu",
   description: "Pay per lead. $0.10 each. No seats, no contracts, cancel anytime.",
 };
 
 const faqs = [
-  { q: "What counts as one lead?", a: "One business record. Whether it has 1 signal or all 4, it's 10 credits — $0.10." },
+  { q: "What counts as one lead?", a: "One business record. Whether it has 1 signal or all 4, it's 10 credits, or $0.10." },
   { q: "Do credits roll over?", a: "Monthly plan credits reset each cycle. Top-up credits never expire." },
   { q: "Can I cancel anytime?", a: "Yes. One click in your dashboard. No retention call." },
-  { q: "Is there a free trial?", a: "Yes — 50 free leads, no credit card." },
+  { q: "Is there a free trial?", a: "Yes, 50 free leads, no credit card." },
   { q: "Do you have an annual plan?", a: "Not yet. Monthly only while we're in beta." },
   { q: "What about team seats?", a: "All paid plans include unlimited seats inside one workspace. Multi-workspace coming soon." },
 ];

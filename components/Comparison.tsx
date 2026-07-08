@@ -1,18 +1,20 @@
-// Differentiation table — Lylu vs Apollo vs ZoomInfo.
-// The "time to first export" row is highlighted as the knockout punch.
+// Differentiation table — Lylu vs. the two alternatives most people weigh:
+// big sales databases, or doing it by hand. Plain language, no insider names.
+// The "time to a usable list" row is the knockout punch.
 
 const rows: {
   label: string;
   lylu: string;
-  apollo: string;
-  zoom: string;
+  database: string;
+  manual: string;
   highlight?: boolean;
 }[] = [
-  { label: "Per-lead cost", lylu: "$0.10", apollo: "$0.30–0.50", zoom: "$1.00+" },
-  { label: "Entry plan", lylu: "$0 · 50 leads free", apollo: "$99/mo", zoom: "Book a sales call" },
-  { label: "Local / SMB data", lylu: "Built for it", apollo: "Thin", zoom: "Enterprise-only" },
-  { label: "Time to first export", lylu: "~2 min", apollo: "Hours", zoom: "Days", highlight: true },
-  { label: "Commitment", lylu: "Cancel anytime", apollo: "Annual upsell", zoom: "Annual + seats" },
+  { label: "Cost per lead", lylu: "$0.10", database: "$0.30 to $1.00+", manual: "Hours of your time" },
+  { label: "To get started", lylu: "Free, 50 leads, no card", database: "Paid plans plus sales calls", manual: "Copy-paste from Google" },
+  { label: "Who it's for", lylu: "Any business", database: "Enterprise sales teams", manual: "Whoever has the time" },
+  { label: "Track & follow up", lylu: "Built in", database: "Data only", manual: "Spreadsheets everywhere" },
+  { label: "Time to a usable list", lylu: "~2 min", database: "Hours", manual: "Days", highlight: true },
+  { label: "Commitment", lylu: "Cancel anytime", database: "Annual contracts", manual: "None" },
 ];
 
 export default function Comparison() {
@@ -20,15 +22,14 @@ export default function Comparison() {
     <section className="reveal relative z-10 mx-auto max-w-4xl px-6 py-14 sm:py-24">
       <div className="text-center">
         <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent2">
-          Why operators switch
+          Why people switch
         </div>
         <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-          Same leads. A fraction of the time and cost.
+          Everything in one place, for a fraction of the cost.
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-muted">
-          We don&apos;t out-data the enterprise giants. We get you from
-          &quot;who do I pitch&quot; to an exported list before their demo call
-          is even scheduled.
+          The big databases are built for enterprise sales teams. Doing it by
+          hand eats your week. Lylu gives you the whole workflow in minutes.
         </p>
       </div>
 
@@ -36,8 +37,8 @@ export default function Comparison() {
         <div className="grid grid-cols-4 border-b border-border px-4 py-3 text-xs uppercase tracking-wider text-muted">
           <div />
           <div className="text-center font-semibold text-white">Lylu</div>
-          <div className="text-center">Apollo</div>
-          <div className="text-center">ZoomInfo</div>
+          <div className="text-center">Big databases</div>
+          <div className="text-center">By hand</div>
         </div>
         {rows.map((r) => (
           <div
@@ -54,13 +55,13 @@ export default function Comparison() {
             >
               {r.lylu}
             </div>
-            <div className="text-center text-muted">{r.apollo}</div>
-            <div className="text-center text-muted">{r.zoom}</div>
+            <div className="text-center text-muted">{r.database}</div>
+            <div className="text-center text-muted">{r.manual}</div>
           </div>
         ))}
       </div>
       <p className="mt-3 text-center text-[10px] text-muted">
-        Competitor pricing reflects publicly listed plans as of 2026; subject to change.
+        Ranges reflect typical market pricing; actual costs vary.
       </p>
     </section>
   );

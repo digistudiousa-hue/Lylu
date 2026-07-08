@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { SIGNUP_URL } from "@/lib/site";
 
 type Props = {
@@ -9,52 +9,30 @@ type Props = {
   featured?: boolean;
 };
 
+// Picking a plan no longer jumps straight to Stripe. Paid plans route to the
+// /get-started/[plan] bridge page (confirm + reassure, then checkout there);
+// the free plan goes straight to signup since there's nothing to purchase.
 export default function PricingButton({ plan, label, featured }: Props) {
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const router = useRouter();
 
-  async function go() {
-    setError(null);
-
+  function go() {
     if (plan === "free") {
       window.location.href = SIGNUP_URL;
       return;
     }
-
-    setLoading(true);
-    try {
-      const res = await fetch("/api/checkout", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ plan }),
-      });
-      const data = await res.json();
-      if (!res.ok || !data.url) {
-        throw new Error(data.error || "Checkout failed");
-      }
-      window.location.href = data.url;
-    } catch (e) {
-      setError(e instanceof Error ? e.message : "Checkout failed");
-      setLoading(false);
-    }
+    router.push(`/get-started/${plan}`);
   }
 
   return (
-    <>
-      <button
-        onClick={go}
-        disabled={loading}
-        className={`mt-6 w-full rounded-lg py-2.5 text-sm font-semibold transition disabled:opacity-60 ${
-          featured
-            ? "bg-accent text-white hover:bg-accent2"
-            : "border border-border bg-panel text-white hover:border-accent"
-        }`}
-      >
-        {loading ? "Redirecting…" : label}
-      </button>
-      {error && (
-        <p className="mt-2 text-center text-xs text-red-400">{error}</p>
-      )}
-    </>
+    <button
+      onClick={go}
+      className={`mt-6 w-full rounded-lg py-2.5 text-sm font-semibold transition ${
+        featured
+          ? "bg-accent text-white hover:bg-accent2"
+          : "border border-border bg-panel text-white hover:border-accent"
+      }`}
+    >
+      {label}
+    </button>
   );
 }

@@ -59,7 +59,7 @@ export default function DemoSearch() {
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           required
-          placeholder="Work email — we'll have your leads ready inside"
+          placeholder="Work email, we'll have your leads ready inside"
           className="flex-1 rounded-lg border border-border bg-bg/60 px-3 py-2.5 text-sm text-white placeholder:text-muted focus:border-accent focus:outline-none"
         />
         <button
@@ -84,7 +84,7 @@ export default function DemoSearch() {
 
       {error && <p className="mt-3 text-center text-xs text-red-400">{error}</p>}
       <p className="mt-3 text-center text-[11px] text-muted">
-        Free — 50 leads, no card. We&apos;ll run your search the moment you&apos;re in.
+        Free, 50 leads, no card. We&apos;ll run your search the moment you&apos;re in.
       </p>
     </form>
   );

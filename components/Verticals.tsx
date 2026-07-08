@@ -14,14 +14,14 @@ export default function Verticals() {
           Coverage
         </div>
         <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-          Every business on Google Maps.{" "}
+          Any business. Any industry.{" "}
           <span className="bg-gradient-to-r from-accent2 to-accent bg-clip-text text-transparent">
-            Every city in the US.
+            Any city.
           </span>
         </h2>
         <p className="mx-auto mt-3 max-w-2xl text-muted">
-          If they have a Maps listing, you can pitch them. Search any vertical
-          in any zip code, anytime.
+          If it&apos;s on the map, it&apos;s a lead. Search any kind of business,
+          anywhere in the US, anytime.
         </p>
       </div>
 
@@ -37,7 +37,7 @@ export default function Verticals() {
           </span>
         ))}
         <span className="rounded-full border border-accent/40 bg-accent/10 px-3 py-1.5 text-sm text-accent2">
-          + every other vertical
+          + everything else
         </span>
       </div>
     </section>

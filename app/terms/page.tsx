@@ -1,6 +1,6 @@
 import LegalLayout from "@/components/LegalLayout";
 
-export const metadata = { title: "Terms of Service — Lylu" };
+export const metadata = { title: "Terms of Service | Lylu" };
 
 const H2 = ({ children }: { children: React.ReactNode }) => (
   <h2 className="mt-10 mb-3 text-xl font-semibold text-white">{children}</h2>

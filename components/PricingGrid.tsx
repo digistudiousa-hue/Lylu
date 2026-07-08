@@ -1,26 +1,10 @@
 import PricingButton from "./PricingButton";
-
-type PlanKey = "free" | "starter" | "launch" | "pro";
-
-const plans: {
-  key: PlanKey;
-  name: string;
-  price: string;
-  leads: string;
-  perLead: string;
-  cta: string;
-  featured: boolean;
-}[] = [
-  { key: "free", name: "Free trial", price: "$0", leads: "50 leads", perLead: "On us", cta: "Start free", featured: false },
-  { key: "starter", name: "Starter", price: "$35", leads: "350 leads / mo", perLead: "$0.10 / lead", cta: "Get Starter", featured: false },
-  { key: "launch", name: "Launch", price: "$97", leads: "1,000 leads / mo", perLead: "$0.097 / lead", cta: "Get Launch", featured: true },
-  { key: "pro", name: "Pro", price: "$247", leads: "2,500 leads / mo", perLead: "$0.099 / lead", cta: "Get Pro", featured: false },
-];
+import { PLANS } from "@/lib/plans";
 
 export default function PricingGrid() {
   return (
     <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-      {plans.map((p) => (
+      {PLANS.map((p) => (
         <div
           key={p.name}
           className={`relative rounded-2xl border p-6 ${
@@ -42,9 +26,9 @@ export default function PricingGrid() {
           <div className="mt-1 text-sm text-accent2">{p.leads}</div>
           <div className="text-xs text-muted">{p.perLead}</div>
           <ul className="mt-5 space-y-2 text-sm text-muted">
-            <li>✓ Full Business Hub access</li>
-            <li>✓ All filters & signals</li>
-            <li>✓ CSV export</li>
+            <li>✓ Find leads on any business</li>
+            <li>✓ Track every lead in one place</li>
+            <li>✓ Follow up in-app or export</li>
             <li>✓ Cancel anytime</li>
           </ul>
           <PricingButton plan={p.key} label={p.cta} featured={p.featured} />

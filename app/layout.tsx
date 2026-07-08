@@ -3,23 +3,23 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.lylu.ai"),
-  title: "Lylu — Source local leads for every client, in minutes",
+  title: "Find, track, and follow up on leads | Lylu",
   description:
-    "Turn any business on Google Maps into an export-ready lead — phone, ratings, and socials included. $0.10 a lead. Built for agencies and outbound operators.",
+    "Lylu helps you find businesses to reach out to, keep every lead organized, and follow up until they become customers. Start free with 50 leads, no card.",
   icons: { icon: "/favicon.svg" },
   openGraph: {
-    title: "Lylu — Source local leads for every client, in minutes",
+    title: "Find, track, and follow up on leads | Lylu",
     description:
-      "Every business on Google Maps, export-ready. Phone, ratings, socials. $0.10 a lead. Built for agencies.",
+      "Lylu helps you find businesses to reach out to, keep every lead organized, and follow up until they become customers. Start free with 50 leads, no card.",
     url: "https://www.lylu.ai",
     siteName: "Lylu",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lylu — Source local leads for every client, in minutes",
+    title: "Find, track, and follow up on leads | Lylu",
     description:
-      "Every business on Google Maps, export-ready. $0.10 a lead. Built for agencies.",
+      "Find, track, and follow up on leads, all in one place. Start free with 50 leads, no card.",
   },
 };
 

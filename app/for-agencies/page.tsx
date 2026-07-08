@@ -5,7 +5,7 @@ import AgencyMath from "@/components/AgencyMath";
 import { SIGNUP_URL } from "@/lib/site";
 
 export const metadata = {
-  title: "Lylu for Agencies — Local leads at agency scale",
+  title: "Lylu for Agencies | Leads at agency scale",
   description: "The cheapest, fastest way to source local business leads for your clients. Built for lead-gen agencies, local SEO shops, and fractional SDRs.",
 };
 
@@ -21,8 +21,8 @@ export default function ForAgenciesPage() {
           Source leads for{" "}
           <span className="bg-gradient-to-r from-accent2 to-accent bg-clip-text text-transparent">
             every client
-          </span>{" "}
-          — from under 10 cents a lead.
+          </span>
+          , from under 10 cents a lead.
         </h1>
         <p className="mx-auto mt-5 max-w-xl text-lg text-muted">
           1,000 fresh, filtered local business leads for $97. Per client, per month.
@@ -33,7 +33,7 @@ export default function ForAgenciesPage() {
             href={SIGNUP_URL}
             className="rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-accent/30 hover:bg-accent2"
           >
-            Start free — 50 leads on us
+            Start free, 50 leads on us
           </a>
           <a
             href="#how"
@@ -65,7 +65,7 @@ export default function ForAgenciesPage() {
 
       <section id="how" className="mx-auto max-w-5xl px-6 py-24">
         <h2 className="text-center text-3xl font-bold tracking-tight text-white sm:text-4xl">
-          A clean source of truth — for every client you run.
+          A clean source of truth for every client you run.
         </h2>
         <div className="mt-12 grid gap-5 md:grid-cols-3">
           {[

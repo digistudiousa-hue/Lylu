@@ -1,6 +1,6 @@
 import PageShell from "@/components/PageShell";
 
-export const metadata = { title: "Security — Lylu" };
+export const metadata = { title: "Security | Lylu" };
 
 const items = [
   {
@@ -9,7 +9,7 @@ const items = [
   },
   {
     t: "We never store card numbers",
-    d: "Payments are processed by Stripe — a Level 1 PCI-DSS certified processor. Card details never touch our servers.",
+    d: "Payments are processed by Stripe, a Level 1 PCI-DSS certified processor. Card details never touch our servers.",
   },
   {
     t: "Authentication by Clerk",
@@ -48,7 +48,7 @@ export default function SecurityPage() {
           Built on the same stack we&apos;d trust with our own data.
         </h1>
         <p className="mt-6 text-lg text-muted">
-          Lylu runs on Vercel, Supabase, Clerk, and Stripe — providers
+          Lylu runs on Vercel, Supabase, Clerk, and Stripe, providers
           chosen specifically for their security posture and certifications.
           Here&apos;s what that means for you.
         </p>

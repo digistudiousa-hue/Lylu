@@ -84,7 +84,7 @@ export default function DashboardMock() {
         {/* Package tabs */}
         <div className="grid grid-cols-2 gap-3 border-b border-border bg-bg/40 px-4 py-4 sm:grid-cols-4 sm:px-5">
           {[
-            { n: "Business Hub", d: "Company directory — ratings, phone & social", active: true },
+            { n: "Business Hub", d: "Company directory: ratings, phone & social", active: true },
             { n: "Decision Makers", d: "Key contacts with LinkedIn & email", soon: true },
             { n: "AI Sales Intelligence", d: "AI-generated outreach sequences", soon: true },
             { n: "Live Execution", d: "Done-for-you outreach campaigns", soon: true },

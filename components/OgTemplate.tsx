@@ -3,7 +3,7 @@
 
 export const ogSize = { width: 1200, height: 630 };
 export const ogAlt =
-  "Lylu — Source local leads for every client, in minutes.";
+  "Lylu: find, track, and follow up on leads.";
 
 export function OgTemplate() {
   return (
@@ -58,8 +58,8 @@ export function OgTemplate() {
             maxWidth: "1000px",
           }}
         >
-          Source local leads for every client,&nbsp;
-          <span style={{ display: "flex", color: "#A78BFA" }}>in minutes.</span>
+          Your next customer is&nbsp;
+          <span style={{ display: "flex", color: "#A78BFA" }}>already on the map.</span>
         </div>
         <div
           style={{
@@ -69,14 +69,14 @@ export function OgTemplate() {
             maxWidth: "920px",
           }}
         >
-          Every business on Google Maps — phone, ratings &amp; socials,
-          export-ready. $0.10 a lead.
+          Find them, reach out, and follow up until they say yes. Every lead in
+          one place.
         </div>
       </div>
 
       {/* Chips */}
       <div style={{ display: "flex", gap: "16px" }}>
-        {["$0.10 / lead", "US-wide coverage", "Built for agencies"].map((c) => (
+        {["$0.10 / lead", "First 50 free", "Find · Track · Follow up"].map((c) => (
           <div
             key={c}
             style={{

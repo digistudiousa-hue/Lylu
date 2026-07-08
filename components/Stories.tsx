@@ -1,33 +1,33 @@
 const stories = [
   {
-    tag: "Lead-gen agency",
-    headline: "One search per client, every Monday morning.",
+    tag: "Marketing agency",
+    headline: "More prospects for every client, every week.",
     steps: [
-      "Open Lylu and run one search per client — plumbers in Dallas, roofers in Phoenix, gyms in Chicago.",
-      "Filter to has-phone + 4.5★+ to drop the long tail before exporting.",
-      "Drop each CSV into its own Instantly workspace. Campaigns are live before 10am.",
+      "Search the kind of business each client wants to reach, like dentists in Miami or gyms in Chicago.",
+      "Filter down to the leads worth contacting and drop the rest before you start.",
+      "Track outreach per client and follow up without losing your place.",
     ],
-    why: "Replaces Apollo + Clay + a VA doing manual Google Maps research — three line items down to one.",
+    why: "One tool instead of a list scraper, a spreadsheet, and a separate reminder app.",
   },
   {
-    tag: "Local SEO shop",
-    headline: "Find the businesses worth pitching — before you dial.",
+    tag: "Accounting firm",
+    headline: "Grow your client base between busy seasons.",
     steps: [
-      "Search a vertical and city: dentists in Brooklyn, law firms in Queens.",
-      "Filter on has-phone + minimum star rating — surfaces businesses that actively manage their presence.",
-      "Export to a calling list. Research that used to take days happens in one sitting.",
+      "Find businesses in your area that fit the clients you like to work with.",
+      "Save them to your dashboard and mark who you've already reached out to.",
+      "Follow up on a schedule so warm leads don't go cold.",
     ],
-    why: "The bottleneck in local SEO outreach is qualification. Lylu's filters do that work before you touch the phone.",
+    why: "A simple, repeatable way to bring in new clients, no sales background needed.",
   },
   {
-    tag: "Fractional SDR",
-    headline: "Three clients. One plan. No seat math.",
+    tag: "Service business",
+    headline: "Keep the calendar full with new work.",
     steps: [
-      "Run a separate search per client — medical in Tampa, HVAC in Denver, agencies in LA.",
-      "Export each to its own sending workspace (Instantly, Smartlead, or a spreadsheet).",
-      "One Launch plan covers all three. No per-seat licenses, no per-client accounts.",
+      "Search for the businesses and areas you want more work from.",
+      "Reach out and keep every conversation in one place.",
+      "Get nudged to follow up so no opportunity slips away.",
     ],
-    why: "Running outbound for multiple SMB clients used to mean multiple Apollo seats. Lylu doesn't charge per seat or per client.",
+    why: "Spend less time chasing leads and more time doing the work.",
   },
 ];
 
@@ -36,14 +36,14 @@ export default function Stories() {
     <section className="relative z-10 mx-auto max-w-6xl px-6 py-14 sm:py-24">
       <div className="text-center">
         <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent2">
-          How operators use Lylu
+          How businesses use Lylu
         </div>
         <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-          Three workflows. One tool.
+          Three ways to grow. One tool.
         </h2>
         <p className="mx-auto mt-3 max-w-2xl text-muted">
-          Whether you run outbound for clients, pitch businesses for SEO, or manage
-          campaigns as a fractional SDR — the workflow is the same. Search, filter, export, pitch.
+          Whether you&apos;re winning clients for others or growing your own
+          business, the flow is the same: find, track, follow up, win.
         </p>
       </div>
 
