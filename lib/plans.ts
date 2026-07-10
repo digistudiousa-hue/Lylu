@@ -14,7 +14,7 @@ export type Plan = {
 };
 
 export const PLANS: Plan[] = [
-  { key: "free",    name: "Free trial", price: "Pending", leads: "",             perLead: "",              cta: "Start free",  featured: false },
+  { key: "free",    name: "Free trial", price: "Pending", leads: "",             perLead: "",              cta: "Get started", featured: false },
   { key: "starter", name: "Starter",    price: "$35",  leads: "350 leads / mo",  perLead: "$0.10 / lead",  cta: "Get Starter", featured: false },
   { key: "launch",  name: "Launch",     price: "$97",  leads: "1,000 leads / mo", perLead: "$0.097 / lead", cta: "Get Launch",  featured: true  },
   { key: "pro",     name: "Pro",        price: "$247", leads: "2,500 leads / mo", perLead: "$0.099 / lead", cta: "Get Pro",     featured: false },
