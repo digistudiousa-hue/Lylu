@@ -25,7 +25,7 @@ export default function AgencyMath() {
         <div className="rounded-2xl border border-accent bg-gradient-to-b from-accent/10 to-transparent p-6 glow">
           <div className="text-sm uppercase tracking-wider text-accent2">With Lylu</div>
           <ul className="mt-3 space-y-2 text-sm text-muted">
-            <li>Lylu Launch plan: <span className="text-white">$97/mo</span></li>
+            <li>Lylu Team plan: <span className="text-white">$97/mo</span></li>
             <li>1,000 fresh leads every month</li>
             <li>Find, track, and follow up in one place</li>
             <li className="border-t border-border pt-2">Total: <span className="text-white font-semibold">$97/mo</span></li>
