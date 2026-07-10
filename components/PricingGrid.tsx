@@ -21,7 +21,7 @@ export default function PricingGrid() {
           <div className="text-sm text-muted">{p.name}</div>
           <div className="mt-3 flex items-baseline gap-1">
             <span className="text-4xl font-bold text-white">{p.price}</span>
-            {p.price !== "$0" && <span className="text-sm text-muted">/mo</span>}
+            {p.key !== "free" && <span className="text-sm text-muted">/mo</span>}
           </div>
           <div className="mt-1 text-sm text-accent2">{p.leads}</div>
           <div className="text-xs text-muted">{p.perLead}</div>

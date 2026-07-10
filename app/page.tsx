@@ -83,7 +83,7 @@ export default function Home() {
             href={SIGNUP_URL}
             className="rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-accent/30 hover:bg-accent2"
           >
-            Start free, 50 leads on us
+            Get started
           </a>
           <a
             href="#how-it-works"
@@ -219,7 +219,7 @@ export default function Home() {
                 href={SIGNUP_URL}
                 className="mt-5 inline-block rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-accent/30 hover:bg-accent2"
               >
-                Start free, 50 leads on us
+                Get started
               </a>
             </div>
           );
