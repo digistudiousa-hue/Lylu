@@ -53,7 +53,7 @@ const SocialPill = ({ k }: { k: string }) => {
 
 export default function DashboardMock() {
   return (
-    <div className="relative mx-auto w-full max-w-6xl">
+    <div className="relative mx-auto w-full max-w-content">
       <div className="absolute inset-x-10 -top-10 h-40 bg-accent/30 blur-3xl rounded-full" />
       <div className="relative rounded-2xl border border-border bg-panel/90 backdrop-blur shadow-2xl overflow-hidden glow">
         {/* Window chrome */}

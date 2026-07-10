@@ -4,7 +4,7 @@ import Logo from "./Logo";
 export default function Footer() {
   return (
     <footer className="relative z-10 border-t border-border">
-      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-8 text-xs text-muted md:flex-row">
+      <div className="mx-auto flex max-w-content flex-col items-center justify-between gap-4 px-6 py-8 text-xs text-muted md:flex-row">
         <Logo />
         <div>© {new Date().getFullYear()} Digital Studio USA LLC. All rights reserved.</div>
         <div className="flex flex-wrap justify-center gap-5">
