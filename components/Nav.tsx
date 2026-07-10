@@ -5,7 +5,7 @@ import { SIGNIN_URL } from "@/lib/site";
 
 export default function Nav() {
   return (
-    <nav className="relative z-50 mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+    <nav className="relative z-50 mx-auto flex max-w-content items-center justify-between px-6 py-5">
       <Link href="/"><Logo /></Link>
       <div className="hidden gap-8 text-sm text-muted md:flex">
         <Link href="/#product" className="hover:text-white">Product</Link>

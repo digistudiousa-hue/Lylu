@@ -34,7 +34,7 @@ function Track({ hidden = false }: { hidden?: boolean }) {
 export default function LogoReel() {
   return (
     <section className="relative z-10 border-y border-border bg-panel/20 py-8">
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-content px-6">
         <div className="text-center text-[11px] font-semibold uppercase tracking-widest text-muted">
           CSV export, ready for the tools you already run
         </div>

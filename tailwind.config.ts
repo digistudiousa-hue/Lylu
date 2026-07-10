@@ -4,6 +4,12 @@ export default {
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
   theme: {
     extend: {
+      maxWidth: {
+        // Shared structural content width for the whole marketing site.
+        // Wider than max-w-6xl (1152px) so wide screens feel fuller; prose
+        // blocks stay capped separately (max-w-2xl/3xl) for readability.
+        content: "84rem", // 1344px
+      },
       colors: {
         bg: "#0A0A0F",
         panel: "#11111A",

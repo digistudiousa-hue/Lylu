@@ -63,7 +63,7 @@ export default function Home() {
       <Nav />
 
       {/* HERO */}
-      <section className="relative z-10 mx-auto max-w-6xl px-6 pt-6 pb-10 text-center sm:pt-10 sm:pb-16">
+      <section className="relative z-10 mx-auto max-w-content px-6 pt-6 pb-10 text-center sm:pt-10 sm:pb-16">
         <div className="mx-auto mb-6 inline-flex items-center gap-2 rounded-full border border-border bg-panel/60 px-3 py-1 text-xs text-muted">
           <span className="h-1.5 w-1.5 rounded-full bg-accent2" />
           Find, track, and follow up in one place
@@ -112,7 +112,7 @@ export default function Home() {
 
       {/* STATS STRIP */}
       <section className="relative z-10 border-y border-border bg-panel/30">
-        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-6 py-6 sm:py-8 md:grid-cols-4">
+        <div className="mx-auto grid max-w-content grid-cols-2 gap-6 px-6 py-6 sm:py-8 md:grid-cols-4">
           {[
             ["Any industry", "accountants to agencies"],
             ["Any location", "every city, one search"],
@@ -140,7 +140,7 @@ export default function Home() {
       </section>
 
       {/* SOLUTION / PRODUCT */}
-      <section id="product" className="reveal relative z-10 mx-auto max-w-6xl px-6 py-10 sm:py-16">
+      <section id="product" className="reveal relative z-10 mx-auto max-w-content px-6 py-10 sm:py-16">
         <div className="text-center">
           <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent2">
             How it works
@@ -187,7 +187,7 @@ export default function Home() {
       <Verticals />
 
       {/* ROADMAP */}
-      <section id="roadmap" className="reveal relative z-10 mx-auto max-w-6xl px-6 py-10 sm:py-16">
+      <section id="roadmap" className="reveal relative z-10 mx-auto max-w-content px-6 py-10 sm:py-16">
         <div className="text-center">
           <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent2">
             What&apos;s coming
@@ -262,7 +262,7 @@ export default function Home() {
       <BuiltOn />
 
       {/* PRICING */}
-      <section id="pricing" className="reveal relative z-10 mx-auto max-w-6xl px-6 py-10 sm:py-16">
+      <section id="pricing" className="reveal relative z-10 mx-auto max-w-content px-6 py-10 sm:py-16">
         <div className="text-center">
           <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent2">
             Pricing
