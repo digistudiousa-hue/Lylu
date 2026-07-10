@@ -4,7 +4,7 @@
 
 export default function AgencyMath() {
   return (
-    <section className="reveal relative z-10 mx-auto max-w-5xl px-6 py-14 sm:py-24">
+    <section className="reveal relative z-10 mx-auto max-w-5xl px-6 py-10 sm:py-16">
       <h2 className="text-center text-3xl font-bold tracking-tight text-white sm:text-4xl">
         The math.
       </h2>
@@ -12,7 +12,7 @@ export default function AgencyMath() {
         Here&apos;s what most people spend to find, track, and follow up on leads,
         versus one Lylu plan that does all three.
       </p>
-      <div className="mt-10 grid gap-5 md:grid-cols-2">
+      <div className="mt-8 grid gap-5 md:grid-cols-2">
         <div className="rounded-2xl border border-border bg-panel/60 p-6">
           <div className="text-sm uppercase tracking-wider text-muted">The usual way</div>
           <ul className="mt-3 space-y-2 text-sm text-muted">

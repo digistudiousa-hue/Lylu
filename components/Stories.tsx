@@ -33,7 +33,7 @@ const stories = [
 
 export default function Stories() {
   return (
-    <section className="relative z-10 mx-auto max-w-6xl px-6 py-14 sm:py-24">
+    <section className="relative z-10 mx-auto max-w-6xl px-6 py-10 sm:py-16">
       <div className="text-center">
         <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent2">
           How businesses use Lylu
@@ -47,7 +47,7 @@ export default function Stories() {
         </p>
       </div>
 
-      <div className="-mx-6 mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-2 sm:mx-0 sm:mt-12 sm:grid sm:grid-cols-3 sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0">
+      <div className="-mx-6 mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-2 sm:mx-0 sm:mt-10 sm:grid sm:grid-cols-3 sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0">
         {stories.map((s) => (
           <article
             key={s.headline}

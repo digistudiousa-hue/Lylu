@@ -6,7 +6,7 @@ export const metadata = { title: "About | Lylu" };
 export default function AboutPage() {
   return (
     <PageShell>
-      <section className="mx-auto max-w-3xl px-6 pt-20 pb-12 text-center">
+      <section className="mx-auto max-w-3xl px-6 pt-14 pb-10 text-center">
         <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent2">
           About
         </div>

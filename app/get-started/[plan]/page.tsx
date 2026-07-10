@@ -35,7 +35,7 @@ export default async function GetStartedPage({
 
   return (
     <PageShell>
-      <section className="mx-auto max-w-4xl px-6 pt-16 pb-20">
+      <section className="mx-auto max-w-4xl px-6 pt-12 pb-16">
         <Link href="/#pricing" className="text-xs text-muted hover:text-white">
           ← Back to plans
         </Link>

@@ -63,7 +63,7 @@ export default function Home() {
       <Nav />
 
       {/* HERO */}
-      <section className="relative z-10 mx-auto max-w-6xl px-6 pt-10 pb-14 text-center sm:pt-16 sm:pb-24">
+      <section className="relative z-10 mx-auto max-w-6xl px-6 pt-6 pb-10 text-center sm:pt-10 sm:pb-16">
         <div className="mx-auto mb-6 inline-flex items-center gap-2 rounded-full border border-border bg-panel/60 px-3 py-1 text-xs text-muted">
           <span className="h-1.5 w-1.5 rounded-full bg-accent2" />
           Find, track, and follow up in one place
@@ -105,14 +105,14 @@ export default function Home() {
           ))}
         </div>
 
-        <div className="mt-10 sm:mt-16">
+        <div className="mt-8 sm:mt-10">
           <DashboardMock />
         </div>
       </section>
 
       {/* STATS STRIP */}
       <section className="relative z-10 border-y border-border bg-panel/30">
-        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-6 py-8 md:grid-cols-4">
+        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-6 py-6 sm:py-8 md:grid-cols-4">
           {[
             ["Any industry", "accountants to agencies"],
             ["Any location", "every city, one search"],
@@ -128,7 +128,7 @@ export default function Home() {
       </section>
 
       {/* PROBLEM */}
-      <section className="reveal relative z-10 mx-auto max-w-4xl px-6 py-14 sm:py-24 text-center">
+      <section className="reveal relative z-10 mx-auto max-w-4xl px-6 py-10 sm:py-16 text-center">
         <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
           Getting new customers shouldn&apos;t take five tools and a spreadsheet.
         </h2>
@@ -140,7 +140,7 @@ export default function Home() {
       </section>
 
       {/* SOLUTION / PRODUCT */}
-      <section id="product" className="reveal relative z-10 mx-auto max-w-6xl px-6 py-14 sm:py-24">
+      <section id="product" className="reveal relative z-10 mx-auto max-w-6xl px-6 py-10 sm:py-16">
         <div className="text-center">
           <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent2">
             How it works
@@ -154,7 +154,7 @@ export default function Home() {
           </p>
         </div>
 
-        <div id="how-it-works" className="mt-10 rounded-2xl border border-border bg-panel/40 p-6 sm:mt-12 sm:p-8">
+        <div id="how-it-works" className="mt-8 rounded-2xl border border-border bg-panel/40 p-5 sm:mt-10 sm:p-6">
           <div className="grid gap-6 md:grid-cols-3">
             {steps.map((s, i) => (
               <div key={s.n} className="relative">
@@ -187,7 +187,7 @@ export default function Home() {
       <Verticals />
 
       {/* ROADMAP */}
-      <section id="roadmap" className="reveal relative z-10 mx-auto max-w-6xl px-6 py-14 sm:py-24">
+      <section id="roadmap" className="reveal relative z-10 mx-auto max-w-6xl px-6 py-10 sm:py-16">
         <div className="text-center">
           <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent2">
             What&apos;s coming
@@ -206,7 +206,7 @@ export default function Home() {
         {(() => {
           const live = roadmap[0];
           return (
-            <div className="mt-10 sm:mt-12 rounded-2xl border border-accent/60 bg-accent/5 p-6 sm:p-8 glow">
+            <div className="mt-8 sm:mt-10 rounded-2xl border border-accent/60 bg-accent/5 p-6 glow">
               <div className="flex items-center gap-3">
                 <span className="rounded-full bg-accent px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white">
                   Live now
@@ -262,7 +262,7 @@ export default function Home() {
       <BuiltOn />
 
       {/* PRICING */}
-      <section id="pricing" className="reveal relative z-10 mx-auto max-w-6xl px-6 py-14 sm:py-24">
+      <section id="pricing" className="reveal relative z-10 mx-auto max-w-6xl px-6 py-10 sm:py-16">
         <div className="text-center">
           <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent2">
             Pricing
@@ -275,13 +275,13 @@ export default function Home() {
             no contracts, cancel anytime.
           </p>
         </div>
-        <div className="mt-12">
+        <div className="mt-10">
           <PricingGrid />
         </div>
       </section>
 
       {/* FAQ */}
-      <section id="faq" className="reveal relative z-10 mx-auto max-w-3xl px-6 py-14 sm:py-24">
+      <section id="faq" className="reveal relative z-10 mx-auto max-w-3xl px-6 py-10 sm:py-16">
         <div className="text-center">
           <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent2">
             FAQ
@@ -290,7 +290,7 @@ export default function Home() {
             Questions, answered.
           </h2>
         </div>
-        <div className="mt-10 divide-y divide-border rounded-2xl border border-border bg-panel/40">
+        <div className="mt-8 divide-y divide-border rounded-2xl border border-border bg-panel/40">
           {faqs.map((f) => (
             <details key={f.q} className="group p-5">
               <summary className="flex cursor-pointer list-none items-center justify-between text-white">
@@ -304,8 +304,8 @@ export default function Home() {
       </section>
 
       {/* FINAL CTA */}
-      <section className="reveal relative z-10 mx-auto max-w-4xl px-6 py-14 sm:py-24">
-        <div className="rounded-3xl border border-accent/40 bg-gradient-to-br from-accent/15 via-panel to-bg p-10 text-center glow">
+      <section className="reveal relative z-10 mx-auto max-w-4xl px-6 py-10 sm:py-16">
+        <div className="rounded-3xl border border-accent/40 bg-gradient-to-br from-accent/15 via-panel to-bg p-8 text-center glow">
           <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
             Find your next customer today.
           </h2>

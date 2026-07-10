@@ -19,7 +19,7 @@ const rows: {
 
 export default function Comparison() {
   return (
-    <section className="reveal relative z-10 mx-auto max-w-4xl px-6 py-14 sm:py-24">
+    <section className="reveal relative z-10 mx-auto max-w-4xl px-6 py-10 sm:py-16">
       <div className="text-center">
         <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent2">
           Why people switch
@@ -33,7 +33,7 @@ export default function Comparison() {
         </p>
       </div>
 
-      <div className="mt-12 overflow-hidden rounded-2xl border border-border bg-panel/60">
+      <div className="mt-10 overflow-hidden rounded-2xl border border-border bg-panel/60">
         <div className="grid grid-cols-4 border-b border-border px-4 py-3 text-xs uppercase tracking-wider text-muted">
           <div />
           <div className="text-center font-semibold text-white">Lylu</div>

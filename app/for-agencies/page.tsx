@@ -12,7 +12,7 @@ export const metadata = {
 export default function ForAgenciesPage() {
   return (
     <PageShell>
-      <section className="mx-auto max-w-6xl px-6 pt-20 pb-12 text-center">
+      <section className="mx-auto max-w-6xl px-6 pt-14 pb-10 text-center">
         <div className="mx-auto mb-6 inline-flex items-center gap-2 rounded-full border border-border bg-panel/60 px-3 py-1 text-xs text-muted">
           <span className="h-1.5 w-1.5 rounded-full bg-accent2" />
           Built for agencies

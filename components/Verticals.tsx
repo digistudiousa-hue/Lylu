@@ -8,7 +8,7 @@ const verticals = [
 
 export default function Verticals() {
   return (
-    <section className="relative z-10 mx-auto max-w-6xl px-6 py-14 sm:py-24">
+    <section className="relative z-10 mx-auto max-w-6xl px-6 py-10 sm:py-16">
       <div className="text-center">
         <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent2">
           Coverage
@@ -25,7 +25,7 @@ export default function Verticals() {
         </p>
       </div>
 
-      <div className="mt-8 flex flex-wrap items-center justify-center gap-2 sm:mt-12">
+      <div className="mt-6 flex flex-wrap items-center justify-center gap-2 sm:mt-10">
         {verticals.map((v, i) => (
           <span
             key={v}
