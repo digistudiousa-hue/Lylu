@@ -38,10 +38,10 @@ export async function POST(req: NextRequest) {
     const session = await getStripe().checkout.sessions.create({
       mode: "subscription",
       line_items: [{ price: priceId, quantity: 1 }],
-      // After successful payment, route the user to the app's sign-up
-      // so Clerk creates their account; Stripe customer is attached via
-      // the session_id query param (the app's webhook will reconcile).
-      success_url: `${app}/sign-up?checkout_session={CHECKOUT_SESSION_ID}`,
+      // After payment, send the buyer to the app's claim page. It routes
+      // signed-out buyers through sign-up (or sign-in) and back, then
+      // attaches this paid session to their account.
+      success_url: `${app}/checkout/complete?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${site}/#pricing`,
       allow_promotion_codes: true,
       billing_address_collection: "auto",
